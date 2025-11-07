@@ -1,0 +1,28 @@
+============================================================
+SARSA TRAINING STATISTICS REPORT
+============================================================
+
+Total Steps: 19,000
+Total Episodes: 16
+
+REWARD STATISTICS:
+  Final Average Reward: 737.50
+  Best Average Reward: 800.00
+  Max Single Episode Reward: 2300.00
+  Mean Average Reward: 494.96
+  Std Average Reward: 348.09
+
+TD ERROR STATISTICS:
+  Final TD Error: 4999.873050
+  Mean TD Error: 263.151651
+  Min TD Error: 0.000000
+  Max TD Error: 4999.873050
+
+LEARNING PROGRESS:
+  First 500k steps avg reward: 494.96
+  Last 500k steps avg reward: 494.96
+  Improvement: 0.0%
+
+MILESTONES:
+
+============================================================

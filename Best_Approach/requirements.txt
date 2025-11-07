@@ -1,0 +1,9 @@
+opencv-python
+numpy
+torch
+tqdm
+gymnasium[atari,accept-rom-license]
+ale-py
+tensorboard
+matplotlib
+pandas

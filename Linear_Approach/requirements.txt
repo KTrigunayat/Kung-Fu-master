@@ -1,0 +1,7 @@
+numpy
+torch
+tqdm
+gymnasium[atari,accept-rom-license]
+ale-py
+matplotlib
+pandas

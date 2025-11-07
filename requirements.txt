@@ -2,5 +2,5 @@ opencv-python
 numpy
 torch
 tqdm
-gymnasium[atari]
+gymnasium[atari,accept-rom-license]
 ale-py

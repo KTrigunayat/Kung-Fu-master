@@ -28,18 +28,18 @@ CONV_OUT_SIZE = CONV_OUT_CHANNELS[2] * \
                   - CONV_KERNELS[2]) // CONV_STRIDEs[2] + 1) ** 2
 
 # --- DQN Hyperparameters ---
-BUFFER_SIZE = 500000
+BUFFER_SIZE = 50000           # Optimized for 8GB RAM systems
 BATCH_SIZE = 32               # Number of samples to draw from the buffer for learning
 GAMMA = 0.99                  # Discount factor
 LEARNING_RATE = 0.0000625
 TARGET_UPDATE_FREQ = 10000    # Frequency (in steps) of updating the target network
 TRAINING_STARTS = 32       # Number of random steps before training begins
-TOTAL_TIMESTEPS = 10000000 
+TOTAL_TIMESTEPS = 2500000  # 2.5 million timesteps 
 
 # --- Epsilon-Greedy Schedule ---
 EPSILON_START = 1.0          
 EPSILON_END = 0.1            
-EPSILON_DECAY_STEPS = 5000000 
+EPSILON_DECAY_STEPS = 1250000  # Decay over half of training 
 
 # --- LOG ---
 LOG_FOLDER = "results"
